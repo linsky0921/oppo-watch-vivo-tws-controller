@@ -26,6 +26,8 @@
 
 - 手表：OPPO Watch X3 mini（OWW263，Android 11 / API 30，466×466 圆屏）实测；
   其他 Android 11+ 圆屏手表理论上可运行，未逐一验证
+- ⚠️ **本应用仅在 OPPO Watch X3 mini 上经过测试，不保证在其他机型上能正常使用；
+  界面按圆屏设计，方形手表未做适配。**
 - 耳机：vivo TWS 4 实测；同协议家族的 vivo / iQOO TWS 可能可用，未验证
 - 前提：耳机已先在手表系统蓝牙中完成配对（本 App 不负责扫描配对）
 
@@ -42,6 +44,11 @@
 本 App 连接 vivo 私有服务 UUID，通过 GAIA 风格的私有二进制协议
 与耳机通信：发查询/设置帧，收应答与主动上报帧。
 不需要 vivo 账号、不联网、不依赖 GMS。
+
+协议实现移植自开源项目
+[NobleS205/vivotwscontrollerforwin11](https://github.com/NobleS205/vivotwscontrollerforwin11)，
+遵循 **GPL-3.0-only** 开源协议；本项目作为其衍生作品，
+同样以 GPL-3.0-only 开源（见文末「开源与致谢」）。
 
 详细原理（帧格式、命令号规律、连接流程、界面实现、官方套件说明）
 见 [docs/项目原理详解.md](docs/项目原理详解.md)。
